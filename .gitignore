@@ -1,0 +1,11 @@
+# Frontend editor/runtime noise
+.vscode/
+node_modules/
+
+# Local server/cache files
+.cache/
+.parcel-cache/
+
+# OS files
+Thumbs.db
+.DS_Store

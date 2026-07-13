@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cozy Comfort SOC Login</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="login">
+    <section class="login-screen" id="loginScreen">
+      <div class="login-card login-layout">
+        <div class="login-intro">
+          <div class="login-brand">
+            <img src="assets/cozy-comfort-logo.svg" alt="Cozy Comfort logo" />
+            <div>
+              <h1>Cozy Comfort</h1>
+              <p>SOC System</p>
+            </div>
+          </div>
+          <h2>Connected order and stock control for the supply chain.</h2>
+          <p class="login-copy">Sign in to the Seller, Distributor, or Manufacturer workspace.</p>
+          <div class="login-highlights">
+            <span>Seller</span>
+            <span>Distributor</span>
+            <span>Manufacturer</span>
+          </div>
+        </div>
+        <div class="login-form-panel">
+          <div class="login-head">
+            <span class="role-chip">Workspace Login</span>
+            <h2>Sign in</h2>
+            <p class="muted">Choose the workspace and continue with your account.</p>
+          </div>
+          <div class="login-role-grid" aria-label="Select workspace">
+            <button class="role-option active" type="button" data-system="seller">
+              <span>Seller</span>
+              <small>Customer orders</small>
+            </button>
+            <button class="role-option" type="button" data-system="distributor">
+              <span>Distributor</span>
+              <small>Stock requests</small>
+            </button>
+            <button class="role-option" type="button" data-system="manufacturer">
+              <span>Manufacturer</span>
+              <small>Production flow</small>
+            </button>
+          </div>
+          <select id="loginSystem" class="sr-only" aria-label="Workspace">
+            <option value="seller">Seller</option>
+            <option value="distributor">Distributor</option>
+            <option value="manufacturer">Manufacturer</option>
+          </select>
+          <div class="form-grid login-form">
+            <label class="field-label">Username
+              <input id="loginUsername" placeholder="Username" autocomplete="username" />
+            </label>
+            <label class="field-label">Password
+              <input id="loginPassword" type="password" placeholder="Password" autocomplete="current-password" />
+            </label>
+            <button id="loginButton" type="button">Sign In</button>
+          </div>
+          <div class="login-demo">
+            <span>Use the account created for the selected workspace.</span>
+          </div>
+          <div id="loginNotice" class="notice"></div>
+        </div>
+      </div>
+    </section>
+    <script src="app.js"></script>
+  </body>
+</html>

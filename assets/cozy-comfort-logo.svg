@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Cozy Comfort Logo</title>
+  <desc id="desc">A compact woven comfort mark for Cozy Comfort SOC System.</desc>
+  <defs>
+    <linearGradient id="bg" x1="38" y1="24" x2="218" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#26c59a"/>
+      <stop offset="1" stop-color="#147c70"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="70" y1="83" x2="188" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d9fff3"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="54" fill="#172033"/>
+  <rect x="22" y="22" width="212" height="212" rx="44" fill="url(#bg)"/>
+  <path d="M70 91c0-12 10-22 22-22h74c20 0 36 16 36 36v59c0 13-10 23-23 23H86c-9 0-16-7-16-16V91Z" fill="#0f5f57" opacity=".34"/>
+  <path d="M63 84c0-13 11-24 24-24h78c20 0 37 17 37 37v57c0 13-11 24-24 24H87c-13 0-24-11-24-24V84Z" fill="url(#fold)"/>
+  <path d="M96 60h69c20 0 37 17 37 37v21h-82c-13 0-24-11-24-24V60Z" fill="#bdf7e7"/>
+  <path d="M63 137h139" stroke="#17856f" stroke-width="12" stroke-linecap="round"/>
+  <path d="M88 82v77M126 82v77M164 96v63" stroke="#17856f" stroke-width="10" stroke-linecap="round" opacity=".9"/>
+  <path d="M85 167c17 20 65 26 93 0" fill="none" stroke="#147c70" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="87" cy="89" r="10" fill="#172033" opacity=".18"/>
+  <circle cx="176" cy="145" r="8" fill="#172033" opacity=".12"/>
+  <path d="M54 203h148" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".38"/>
+</svg>
